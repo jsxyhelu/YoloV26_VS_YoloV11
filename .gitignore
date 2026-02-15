@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 项目特定
+*.pt
+*.pth
+*.onnx
+*.engine
+runs/
+output/
+
+# 临时文件
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# 数据集（如果不想提交大文件）
+# datasets/
+# input/
+
+# Kaggle
+.kaggle/
+kaggle.json
+
+# Trae
+.trae/
+
+# 其他
+.env
+*.env.local
